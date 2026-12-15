@@ -12,6 +12,7 @@ use Magento\Sales\Model\Order;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
 use Reviewscouk\Reviews\Helper\Config;
+use Reviewscouk\Reviews\Helper\OrderDate;
 use Reviewscouk\Reviews\Model\Api;
 use Reviewscouk\Reviews\Observer\SendOrderDetails;
 
@@ -45,7 +46,8 @@ class SendOrderDetailsTest extends TestCase
             $this->createMock(ProductFactory::class),
             $this->createMock(Image::class),
             $this->createMock(Configurable::class),
-            $this->createMock(Grouped::class)
+            $this->createMock(Grouped::class),
+            $this->createMock(OrderDate::class)
         );
     }
 
